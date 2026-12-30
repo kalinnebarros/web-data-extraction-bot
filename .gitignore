@@ -1,0 +1,20 @@
+
+# Ambiente virtual
+.venv/
+
+# Arquivos temporarios do Python
+__pycache__/
+*.py[cod]
+
+# Cache dos testes
+.pytest_cache/
+
+# Arquivos de log
+logs/
+
+# Planilhas geradas
+data/saida/*.xlsx
+
+# Configuracoes locais de editores
+.vscode/
+.idea/
